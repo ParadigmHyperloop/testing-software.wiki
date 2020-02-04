@@ -1,1 +1,1 @@
-[Wiki](https://sites.google.com/mun.ca/testing-software-wiki/home?authuser=1)`
+### [Wiki](https://sites.google.com/mun.ca/testing-software-wiki/home)
